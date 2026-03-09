@@ -1,0 +1,27 @@
+package model;
+
+public class Course {
+
+    private int id;
+    private String courseName;
+    private String description;
+
+    public Course(){}
+
+    public Course(String courseName, String description){
+        this.courseName = courseName;
+        this.description = description;
+    }
+
+    public int getId(){
+        return id;
+    }
+
+    public String getCourseName(){
+        return courseName;
+    }
+
+    public String getDescription(){
+        return description;
+    }
+}
